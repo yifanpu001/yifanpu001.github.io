@@ -153,6 +153,11 @@
       gap: 16px;
       padding: 4px 0 2px;
     }
+    .project + .project {
+      margin-top: 16px;
+      padding-top: 18px;
+      border-top: 1px solid var(--rule);
+    }
     .project-thumb {
       flex: 0 0 136px;
       line-height: 0;
@@ -271,6 +276,19 @@
     <section class="section" id="projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Projects</h2>
       <article class="project">
+        <a class="project-thumb" href="https://www.happywan.com/">
+          <img src="happywan.svg" alt="HappyWan" width="640" height="335">
+        </a>
+        <div class="project-body">
+          <h3 class="project-title">
+            <a href="https://www.happywan.com/">HappyWan</a>
+            <span class="project-org">Alibaba Token Hub</span>
+          </h3>
+          <p>An AI video generation and editing model supporting up to 45s videos and multimodal references. Working on video foundation model pretraining, with a focus on Reference-to-Video generation.</p>
+          <p class="pub-links"><a href="https://www.happywan.com/">Project</a></p>
+        </div>
+      </article>
+      <article class="project">
         <a class="project-thumb" href="https://www.canva.com/magic-layers/">
           <img src="magic-layers.jpg" alt="Magic Layers" width="640" height="335">
         </a>
@@ -365,7 +383,7 @@
   <footer class="footer">
     <div class="footer-inner">
       <span>Yifan Pu</span>
-      <span>Last updated November 2026</span>
+      <span>Last updated December 2026</span>
     </div>
   </footer>
 </body>
